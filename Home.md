@@ -6,5 +6,5 @@
 * [Tomcat](Developer Documentation (Tomcat))
 * WSDL/Web Service
 * [Database](Developer Documentation (Directory Server Database Hibernate Structure))
-* Installation/Setup Guide
+* [Installation/Setup Guide](Developer Documentation (Installation/Setup Guide))
 
