@@ -99,6 +99,11 @@ export MAVEN_HOME=/opt/apache-maven-3.2.3
 PATH=$MAVEN_HOME/bin:$PATH
 ```
 
+**Git**
+
+`sudo yum install git`
+
+
 **Pre-Install Requirements**
 * Create Database schema and tables
 * Add Resource to context.xml
