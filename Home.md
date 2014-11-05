@@ -5,5 +5,6 @@
 * [Maven](Developer Documentation (Maven))
 * [Tomcat](Developer Documentation (Tomcat))
 * WSDL/Web Service
-* Database
+* [Database](Directory Server Database Hibernate Structure (Database))
+* Installation/Setup Guide
 
