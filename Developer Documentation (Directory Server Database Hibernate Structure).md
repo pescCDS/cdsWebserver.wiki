@@ -13,6 +13,21 @@ CREATE TABLE `document_format` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8;
 ```
 
+### DocumentFormat XML
+```xml
+<xs:element name="DocumentFormat" type="EdEx:DocumentFormat" />
+<xs:complexType name="DocumentFormat">
+	<xs:sequence>
+		<xs:element name="id" type="xs:unsignedShort" />
+		<xs:element name="format_name" type="xs:string" />
+		<xs:element name="format_description" type="xs:string" />
+		<xs:element name="format_inuse_count" type="xs:int" />
+		<xs:element name="created_time" type="xs:dateTime" />
+		<xs:element name="modified_time" type="xs:dateTime" />
+	</xs:sequence>
+</xs:complexType>
+```
+
 ### DocumentFormat Hibernate
 ```xml
 <hibernate-mapping package="org.pesc.edexchange.v1_0">
@@ -32,6 +47,7 @@ CREATE TABLE `document_format` (
 </hibernate-mapping>
 ```
 
+
 ### EntityCode SQL
 ```sql
 CREATE TABLE `organization_entity_code` (
@@ -44,6 +60,19 @@ CREATE TABLE `organization_entity_code` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8;
 ```
 
+### EntityCode XML
+```xml
+<xs:element name="EntityCode" type="EdEx:EntityCode" />
+<xs:complexType name="EntityCode">
+	<xs:sequence>
+		<xs:element name="id" type="xs:unsignedShort" />
+		<xs:element name="entity_code" type="xs:int" />
+		<xs:element name="description" type="xs:string" />
+		<xs:element name="created_time" type="xs:dateTime" />
+		<xs:element name="modified_time" type="xs:dateTime" />
+	</xs:sequence>
+</xs:complexType>
+```
 ### EntityCode Hibernate
 ```xml
 <hibernate-mapping package="org.pesc.edexchange.v1_0">
