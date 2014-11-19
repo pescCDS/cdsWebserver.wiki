@@ -20,7 +20,7 @@ CREATE TABLE `organization_directory` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8;
 ```
 
-Next, there needs to be a XML element in the EdExchangeEnvelope_v1.0.7.xsd file. This element will be converted to a JAVA class at build time. The element will need sub-element that should match the column names in the database table as well ass the types.
+Next, there needs to be a XML element in the EdExchangeEnvelope_v1.0.7.xsd file. This element will be converted to a JAVA class at build time. The element will need sub-elements that should match the column names in the database table as well as the types.
 
 ```xml
 <xs:complexType name="Organization">
