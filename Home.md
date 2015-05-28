@@ -4,6 +4,6 @@
 * [Git/GitHub](Developer Documentation (Git GitHub))
 * [Maven](Developer Documentation (Maven))
 * [Tomcat](Developer Documentation (Tomcat))
-* WSDL/Web Service
+* [Design Overview](Project Components)
 * [Database](Developer Documentation (Directory Server Database Hibernate Structure))
 
