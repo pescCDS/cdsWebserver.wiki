@@ -1,11 +1,11 @@
 ## Installation/Setup Guide
 
-These instructions and guides are written for the PESC CDS EdExchange development directory server. The OS for this server is CentOS 6.5.
+These instructions and guides are written for the PESC CDS EdExchange development directory server.
 
 **Pre-Install Software Requirements**
 * Apache Web Server
 * Java JDK 7 SE (OpenJDK 64-Bit)
-* Tomcat 6
+* Tomcat 7
 * ModJK Connectory for Apache Web Server
 * MariaDB
 * Ant
@@ -33,9 +33,9 @@ export JRE_HOME=/usr/lib/jvm/jre-1.7.0-openjdk.x86_64
 export JAVA_HOME=/usr/lib/jvm/java-1.7.0
 ```
 
-**Tomcat 6**
+**Tomcat 7**
 
-`sudo yum install tomcat6`
+`sudo yum install tomcat7`
 
 **ModJK (mod_proxy_ajp) Pass-through for Apache Web Server**
 
